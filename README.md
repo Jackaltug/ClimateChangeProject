@@ -1,5 +1,5 @@
 # -----Climate Change Bot-----
-  This Project is for people to understand better what a CLIMATE CHANGE is and how its being harmfull to earth.
+  This Project is for people to understand better what a CLIMATE CHANGE is and how its being harmfull to the earth ITSELF.
 
 ## -----How Will it work?-----
   This Project will be done at discord by using a bot to create "Games" to help people understand the meaning of what "Climate Change" really is.
