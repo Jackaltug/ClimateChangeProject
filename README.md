@@ -16,7 +16,7 @@
 
 ## -----Things i wanna say about climate change-----
   ### Climate change can be really dangerous if we are ignoring it, it will get bigger and bigger to a point where we wont be able to stop it.
-  ### So thats why climate change is really important in our country, while not only countries but also the entire earth itself. Dont ignore it, spread the news about   ### the climate change, if u dont know what to do
+  ### So thats why climate change is really important in our country, while not only countries but also the entire earth itself. Dont ignore it, spread the news about   the climate change, if u dont know what to do
   ### Just learn while also enjoying fun games in the progress.
   ### Thats all For todays project of mine, i hope one day i can become a good programmer to a point i can help the world.
 
